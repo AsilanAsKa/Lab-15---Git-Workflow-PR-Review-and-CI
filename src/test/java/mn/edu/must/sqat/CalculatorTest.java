@@ -72,7 +72,12 @@ class CalculatorTest {
         assertThrows(IllegalArgumentException.class,
                 () -> calc.divide(10, 0));
     }
-        @Test
+    @Test
+    @DisplayName("divide: бутархай үр дүнг бүхэл тоонд тайрах")
+     void divideTruncatesTowardZero() {
+    assertEquals(-3, calc.divide(-7, 2));
+    }
+    @Test
     void testPercentOf() {
         assertEquals(25.0, calc.percentOf(25, 100));
     }
