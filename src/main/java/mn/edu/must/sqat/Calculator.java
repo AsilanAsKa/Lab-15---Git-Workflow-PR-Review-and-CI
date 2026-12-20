@@ -30,7 +30,12 @@ public final class Calculator {
             throw new IllegalArgumentException("0-д хуваах боломжгүй");
         }
         return a / b;
+    }
+    public double Percent_Of(double a, double b)
+    {
+        return a*100.0/b;
+    }
     // TODO (PR #1): divide(int a, int b) нэмэх
     //   - b == 0 үед IllegalArgumentException("0-д хуваах боломжгүй") шидэх
-  }
+    
 }
