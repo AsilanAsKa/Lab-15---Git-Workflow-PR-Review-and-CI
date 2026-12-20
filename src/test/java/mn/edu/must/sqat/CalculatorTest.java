@@ -72,4 +72,19 @@ class CalculatorTest {
         assertThrows(IllegalArgumentException.class,
                 () -> calc.divide(10, 0));
     }
+        @Test
+    void testPercentOf() {
+        assertEquals(25.0, calc.percentOf(25, 100));
+    }
+
+    @Test
+    void testPercentOfAnotherValue() {
+        assertEquals(25.0, calc.percentOf(50, 200));
+    }
+
+    @Test
+    void testPercentOfByZero() {
+        assertThrows(IllegalArgumentException.class,
+                () -> calc.percentOf(10, 0));
+    }
 }

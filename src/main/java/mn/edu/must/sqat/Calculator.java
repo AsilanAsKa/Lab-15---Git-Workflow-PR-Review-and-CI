@@ -32,6 +32,9 @@ public final class Calculator {
         return a / b;
     }
     public double percentOf(double a, double b) {
+        if (b == 0) {
+            throw new IllegalArgumentException("0-д хуваах боломжгүй");
+        }
         return a * 100.0 / b;
     }
     // TODO (PR #1): divide(int a, int b) нэмэх
